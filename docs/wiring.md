@@ -4,6 +4,8 @@ The ALDL data line is one wire. The PCM pulls it up to 5 V; whoever talks pulls 
 
 ## Arduino Nano (5 V) — do this one first
 
+![Arduino Nano ALDL wiring](images/nano_aldl_wiring.svg)
+
 ```
  Nano D10 (RX) ──────────────┬──────────── DLC pin 9  (12-pin: M)
                              │
@@ -17,6 +19,8 @@ The ALDL data line is one wire. The PCM pulls it up to 5 V; whoever talks pulls 
 Parts: Nano clone, USB cable, one small signal diode (1N4148/1N914, or a 1N5817 Schottky), jumper wires, and something that pushes into the plug: 0.6 mm male Dupont pins or bent paper-clip ends wrapped in tape work for a first test.
 
 ## ESP32 / Raspberry Pi Pico (3.3 V) — later
+
+![Pico and ESP32 BSS138 wiring](images/pico_esp32_wiring.svg)
 
 These boards are **not 5 V tolerant**: the data line will damage the RX pin. Add a BSS138 bidirectional level-shifter module (~$1):
 

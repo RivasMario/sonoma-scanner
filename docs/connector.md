@@ -4,6 +4,8 @@ Under the dash, driver side, left of or under the steering column. 1995 S-trucks
 
 Source: Mitchell "Tests w/ Codes 4.3L, 1995 S10" Fig. 1 and Fig. 2 (in the Google Drive S10/1995 folder).
 
+![1995 Sonoma DLC Pinouts](images/dlc_pinout.svg)
+
 ## 16-pin (most likely on Kinger and Queenie)
 
 ```

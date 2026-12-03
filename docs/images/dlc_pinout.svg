@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="430" rx="14" fill="#0f172a"/>
+
+  <text x="460" y="36" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">1995 GMC Sonoma DLC Pinouts (Looking into the truck's socket)</text>
+  <text x="460" y="58" text-anchor="middle" fill="#94a3b8" font-size="13">1995 S-trucks usually have the 16-pin OBD2-shaped plug, speaking 8192-baud ALDL on Pin 9.</text>
+
+  <!-- 16-pin connector -->
+  <rect x="35" y="85" width="420" height="255" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="245" y="114" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">16-Pin Plug (Most Likely on Kinger &amp; Queenie)</text>
+
+  <!-- Trapezoid shell -->
+  <polygon points="55,135 435,135 415,245 75,245" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+
+  <!-- Top row 1-8 -->
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="75" y="150" width="32" height="32" rx="4" fill="#334155"/><text x="91" y="171" fill="#94a3b8">1</text>
+    <rect x="118" y="150" width="32" height="32" rx="4" fill="#334155"/><text x="134" y="171" fill="#94a3b8">2</text>
+    <rect x="161" y="150" width="32" height="32" rx="4" fill="#334155"/><text x="177" y="171" fill="#94a3b8">3</text>
+    <rect x="204" y="150" width="32" height="32" rx="4" fill="#475569" stroke="#cbd5e1"/><text x="220" y="171" fill="#f8fafc">4</text>
+    <rect x="247" y="150" width="32" height="32" rx="4" fill="#475569" stroke="#f8fafc" stroke-width="2"/><text x="263" y="171" fill="#f8fafc">5</text>
+    <rect x="290" y="150" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/><text x="306" y="171" fill="#93c5fd">6</text>
+    <rect x="333" y="150" width="32" height="32" rx="4" fill="#334155"/><text x="349" y="171" fill="#94a3b8">7</text>
+    <rect x="376" y="150" width="32" height="32" rx="4" fill="#334155"/><text x="392" y="171" fill="#94a3b8">8</text>
+
+    <!-- Bottom row 9-16 -->
+    <rect x="85" y="198" width="32" height="32" rx="4" fill="#14532d" stroke="#22c55e" stroke-width="2.5"/><text x="101" y="219" fill="#86efac">9</text>
+    <rect x="128" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="144" y="219" fill="#94a3b8">10</text>
+    <rect x="171" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="187" y="219" fill="#94a3b8">11</text>
+    <rect x="214" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="230" y="219" fill="#94a3b8">12</text>
+    <rect x="257" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="273" y="219" fill="#94a3b8">13</text>
+    <rect x="300" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="316" y="219" fill="#94a3b8">14</text>
+    <rect x="343" y="198" width="32" height="32" rx="4" fill="#334155"/><text x="359" y="219" fill="#94a3b8">15</text>
+    <rect x="386" y="198" width="32" height="32" rx="4" fill="#7f1d1d" stroke="#ef4444" stroke-width="2.5"/><text x="402" y="219" fill="#fecaca">16</text>
+  </g>
+
+  <text x="55" y="272" fill="#86efac" font-size="12" font-weight="700">Pin 9: 8192-baud Data (4–5 V) → D10 &amp; D11+diode</text>
+  <text x="55" y="292" fill="#e2e8f0" font-size="12" font-weight="700">Pin 5: Signal Ground (0 V) → Nano GND (4 is chassis GND)</text>
+  <text x="55" y="312" fill="#93c5fd" font-size="12" font-weight="700">Pin 6: Diag Enable (jumper 5–6 key ON to flash codes)</text>
+  <text x="55" y="332" fill="#fca5a5" font-size="12" font-weight="700">Pin 16: +12 V Battery Always Hot — NEVER CONNECT</text>
+
+  <!-- 12-pin connector -->
+  <rect x="475" y="85" width="410" height="255" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="680" y="114" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">12-Pin Plug (Early-Build Fallback)</text>
+
+  <rect x="515" y="135" width="330" height="110" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <!-- Top row F E D C B A -->
+    <rect x="535" y="150" width="36" height="32" rx="4" fill="#334155"/><text x="553" y="171" fill="#94a3b8">F</text>
+    <rect x="585" y="150" width="36" height="32" rx="4" fill="#334155"/><text x="603" y="171" fill="#94a3b8">E</text>
+    <rect x="635" y="150" width="36" height="32" rx="4" fill="#334155"/><text x="653" y="171" fill="#94a3b8">D</text>
+    <rect x="685" y="150" width="36" height="32" rx="4" fill="#334155"/><text x="703" y="171" fill="#94a3b8">C</text>
+    <rect x="735" y="150" width="36" height="32" rx="4" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/><text x="753" y="171" fill="#93c5fd">B</text>
+    <rect x="785" y="150" width="36" height="32" rx="4" fill="#475569" stroke="#f8fafc" stroke-width="2"/><text x="803" y="171" fill="#f8fafc">A</text>
+
+    <!-- Bottom row G H J K L M -->
+    <rect x="535" y="198" width="36" height="32" rx="4" fill="#334155"/><text x="553" y="219" fill="#94a3b8">G</text>
+    <rect x="585" y="198" width="36" height="32" rx="4" fill="#334155"/><text x="603" y="219" fill="#94a3b8">H</text>
+    <rect x="635" y="198" width="36" height="32" rx="4" fill="#334155"/><text x="653" y="219" fill="#94a3b8">J</text>
+    <rect x="685" y="198" width="36" height="32" rx="4" fill="#334155"/><text x="703" y="219" fill="#94a3b8">K</text>
+    <rect x="735" y="198" width="36" height="32" rx="4" fill="#334155"/><text x="753" y="219" fill="#94a3b8">L</text>
+    <rect x="785" y="198" width="36" height="32" rx="4" fill="#14532d" stroke="#22c55e" stroke-width="2.5"/><text x="803" y="219" fill="#86efac">M</text>
+  </g>
+
+  <text x="495" y="276" fill="#86efac" font-size="12" font-weight="700">Pin M: 8192-baud Data (4–5 V) → D10 &amp; D11+diode</text>
+  <text x="495" y="298" fill="#e2e8f0" font-size="12" font-weight="700">Pin A: Ground (0 V) → Nano GND</text>
+  <text x="495" y="320" fill="#93c5fd" font-size="12" font-weight="700">Pin B: Test Terminal (jumper A–B key ON to flash codes)</text>
+
+  <!-- Footer -->
+  <rect x="35" y="356" width="850" height="54" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="55" y="379" fill="#fbbf24" font-size="12" font-weight="700">Meter check (Key ON, Engine OFF, black probe on bare metal):</text>
+  <text x="55" y="398" fill="#cbd5e1" font-size="12">Data pin (9 or M) MUST read ~4–5 V. If it reads 0 V or 12 V, stop and re-check the pin orientation.</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="430" rx="14" fill="#0f172a"/>
+
+  <text x="460" y="36" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Future Build: Raspberry Pi Pico / ESP32 (3.3 V) + BSS138 Level Shifter</text>
+  <text x="460" y="58" text-anchor="middle" fill="#fbbf24" font-size="13">3.3 V boards are NOT 5 V tolerant — never wire Pico/ESP32 directly to the 5 V ALDL line.</text>
+
+  <!-- 3.3V Board -->
+  <rect x="40" y="100" width="230" height="250" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.5"/>
+  <text x="155" y="132" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">PICO / ESP32 (3.3 V)</text>
+  <text x="155" y="152" text-anchor="middle" fill="#c7d2fe" font-size="12">Pico: GP1 RX, GP0 TX | ESP32: 16 RX, 17 TX</text>
+
+  <rect x="175" y="170" width="84" height="28" rx="5" fill="#1e293b" stroke="#c084fc"/><text x="217" y="189" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="700">VBUS / 5V</text>
+  <rect x="175" y="206" width="84" height="28" rx="5" fill="#1e293b" stroke="#38bdf8"/><text x="217" y="225" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="700">3V3</text>
+  <rect x="175" y="242" width="84" height="28" rx="5" fill="#1e293b" stroke="#22c55e"/><text x="217" y="261" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">RX (GP1/16)</text>
+  <rect x="175" y="278" width="84" height="28" rx="5" fill="#1e293b" stroke="#f59e0b"/><text x="217" y="297" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">TX (GP0/17)</text>
+  <rect x="175" y="314" width="84" height="28" rx="5" fill="#1e293b" stroke="#94a3b8"/><text x="217" y="333" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">GND</text>
+
+  <!-- BSS138 Module -->
+  <rect x="385" y="130" width="180" height="215" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="475" y="158" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="700">BSS138 SHIFTER</text>
+  <text x="475" y="176" text-anchor="middle" fill="#7dd3fc" font-size="11">LV = 3.3 V  |  HV = 5 V</text>
+
+  <!-- LV pins -->
+  <text x="415" y="225" fill="#bae6fd" font-size="12" font-weight="700">LV</text>
+  <text x="415" y="261" fill="#86efac" font-size="12" font-weight="700">LV1</text>
+  <text x="415" y="333" fill="#e2e8f0" font-size="12" font-weight="700">GND</text>
+
+  <!-- HV pins -->
+  <text x="540" y="189" text-anchor="end" fill="#e9d5ff" font-size="12" font-weight="700">HV</text>
+  <text x="540" y="261" text-anchor="end" fill="#86efac" font-size="12" font-weight="700">HV1</text>
+  <text x="540" y="333" text-anchor="end" fill="#e2e8f0" font-size="12" font-weight="700">GND</text>
+
+  <!-- Connections Left (LV) -->
+  <!-- VBUS/5V routed over top to HV -->
+  <polyline points="259,184 320,184 320,115 610,115 610,184 565,184" fill="none" stroke="#c084fc" stroke-width="3"/>
+  <text x="475" y="107" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="600">5 V from USB / 12V→5V Buck</text>
+
+  <!-- 3V3 to LV -->
+  <line x1="259" y1="220" x2="385" y2="220" stroke="#38bdf8" stroke-width="3"/>
+  <!-- RX to LV1 -->
+  <line x1="259" y1="256" x2="385" y2="256" stroke="#22c55e" stroke-width="3"/>
+  <!-- TX through 1N4148 to LV1 -->
+  <line x1="259" y1="292" x2="295" y2="292" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="295" y="279" width="52" height="26" rx="4" fill="#0f172a" stroke="#f59e0b"/>
+  <rect x="305" y="284" width="5" height="16" fill="#f8fafc"/>
+  <polygon points="335,284 335,300 311,292" fill="#fbbf24"/>
+  <polyline points="347,292 365,292 365,256" fill="none" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="365" cy="256" r="4.5" fill="#22c55e"/>
+  <text x="321" y="317" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="700">1N4148 band→TX</text>
+
+  <!-- GND -->
+  <line x1="259" y1="328" x2="385" y2="328" stroke="#94a3b8" stroke-width="3"/>
+
+  <!-- DLC Plug -->
+  <rect x="665" y="140" width="215" height="210" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="2.5"/>
+  <text x="772" y="172" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">TRUCK DLC PLUG</text>
+
+  <rect x="685" y="232" width="175" height="44" rx="7" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="772" y="251" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Pin 9 (or M)</text>
+  <text x="772" y="268" text-anchor="middle" fill="#86efac" font-size="11">5 V ALDL Data</text>
+
+  <rect x="685" y="298" width="175" height="40" rx="7" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <text x="772" y="323" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Pin 5 (or A) GND</text>
+
+  <!-- HV1 to Pin 9, GND to Pin 5 -->
+  <line x1="565" y1="256" x2="685" y2="256" stroke="#22c55e" stroke-width="3.5"/>
+  <line x1="565" y1="328" x2="685" y2="328" stroke="#94a3b8" stroke-width="3.5"/>
+
+  <!-- Footer -->
+  <rect x="40" y="366" width="840" height="46" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="60" y="394" fill="#cbd5e1" font-size="12">Power rule: NEVER feed raw +12 V (DLC Pin 16 or radio) into Pico/ESP32. Step 12 V down to 5 V with a buck converter first.</text>
+</svg>

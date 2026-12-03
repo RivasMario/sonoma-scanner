@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="520" rx="14" fill="#0f172a"/>
+
+  <!-- Title -->
+  <text x="460" y="38" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">1995 GMC Sonoma (A217 ALDL) — Arduino Nano Wiring</text>
+  <text x="460" y="62" text-anchor="middle" fill="#94a3b8" font-size="13">Laptop USB powers the Nano. Nothing ever connects to DLC Pin 16 (+12 V).</text>
+
+  <!-- Laptop USB -->
+  <rect x="30" y="195" width="110" height="80" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="85" y="230" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="700">LAPTOP</text>
+  <text x="85" y="250" text-anchor="middle" fill="#38bdf8" font-size="12">USB (5 V + Data)</text>
+  <line x1="140" y1="235" x2="195" y2="235" stroke="#38bdf8" stroke-width="4"/>
+  <text x="168" y="224" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600">USB</text>
+
+  <!-- Arduino Nano -->
+  <rect x="195" y="120" width="210" height="240" rx="12" fill="#0b3b60" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="187" y="213" width="22" height="44" rx="4" fill="#94a3b8"/>
+  <text x="300" y="152" text-anchor="middle" fill="#f8fafc" font-size="17" font-weight="700">ARDUINO NANO</text>
+  <text x="300" y="172" text-anchor="middle" fill="#7dd3fc" font-size="12">5 V Board (atmega328old)</text>
+
+  <!-- Nano Pins -->
+  <rect x="320" y="190" width="76" height="32" rx="6" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="358" y="211" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700">D10 (RX)</text>
+
+  <rect x="320" y="248" width="76" height="32" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="358" y="269" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700">D11 (TX)</text>
+
+  <rect x="320" y="306" width="76" height="32" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+  <text x="358" y="327" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">GND</text>
+
+  <!-- Wires from D10 and D11 -->
+  <!-- D10 direct line to splice and DLC pin 9 -->
+  <line x1="396" y1="206" x2="660" y2="206" stroke="#22c55e" stroke-width="4"/>
+  <circle cx="595" cy="206" r="6" fill="#22c55e"/>
+  <text x="495" y="195" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="600">Listen directly (5 V ALDL)</text>
+
+  <!-- D11 through 1N4148 diode to splice -->
+  <line x1="396" y1="264" x2="455" y2="264" stroke="#f59e0b" stroke-width="4"/>
+
+  <!-- Diode box/symbol: Cathode band on LEFT (toward D11) -->
+  <rect x="455" y="242" width="78" height="44" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- Cathode bar (band) on left -->
+  <rect x="472" y="250" width="7" height="28" fill="#f8fafc"/>
+  <!-- Triangle pointing LEFT toward D11 -->
+  <polygon points="512,250 512,278 480,264" fill="#fbbf24"/>
+  <text x="494" y="304" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700">1N4148 / 1N914</text>
+  <text x="494" y="320" text-anchor="middle" fill="#fde68a" font-size="11">BAND TOWARD D11</text>
+
+  <!-- Wire from diode anode to splice -->
+  <polyline points="533,264 595,264 595,206" fill="none" stroke="#f59e0b" stroke-width="4"/>
+
+  <!-- GND wire -->
+  <line x1="396" y1="322" x2="660" y2="322" stroke="#94a3b8" stroke-width="4"/>
+  <text x="528" y="344" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="600">Common Ground</text>
+
+  <!-- DLC Plug Box -->
+  <rect x="660" y="110" width="230" height="310" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="2.5"/>
+  <text x="775" y="142" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">TRUCK DLC PLUG</text>
+  <text x="775" y="162" text-anchor="middle" fill="#94a3b8" font-size="12">Under driver dash</text>
+
+  <!-- Pin 9 / M -->
+  <rect x="680" y="186" width="190" height="42" rx="8" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="775" y="204" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Pin 9 (16-pin)  |  Pin M (12-pin)</text>
+  <text x="775" y="221" text-anchor="middle" fill="#86efac" font-size="11">8192-baud Data (4–5 V key ON)</text>
+
+  <!-- Pin 5 / A -->
+  <rect x="680" y="301" width="190" height="42" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <text x="775" y="319" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">Pin 5 (16-pin)  |  Pin A (12-pin)</text>
+  <text x="775" y="336" text-anchor="middle" fill="#cbd5e1" font-size="11">Signal Ground (0 V, &lt;1 ohm)</text>
+
+  <!-- Pin 16 Danger -->
+  <rect x="680" y="362" width="190" height="44" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+  <text x="775" y="381" text-anchor="middle" fill="#fca5a5" font-size="13" font-weight="700">Pin 16 (+12 V Battery)</text>
+  <text x="775" y="398" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="700">HANDS OFF — DO NOT CONNECT</text>
+
+  <!-- Footer notes -->
+  <rect x="30" y="445" width="860" height="55" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="50" y="469" fill="#e2e8f0" font-size="12" font-weight="700">Quick sanity check before plugging in:</text>
+  <text x="50" y="488" fill="#94a3b8" font-size="12">1) Key ON, Engine OFF: meter Pin 16 (~12 V), Pin 5 (~0 V), Pin 9 (4–5 V).  2) Diode silver/black band faces Nano D11.  3) Close Serial Monitor before running sonoma_scan.py.</text>
+</svg>

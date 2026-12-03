@@ -21,6 +21,8 @@ arduino-cli compile --upload -p <PORT> --fqbn arduino:avr:nano:cpu=atmega328old 
 
 ## Wiring (Nano)
 
+![Arduino Nano ALDL wiring](docs/images/nano_aldl_wiring.svg)
+
 ```
 Nano D10 ─────────┬──── DLC pin 9 (data)      12-pin plug: M
 Nano D11 ──|◄─────┘     1N4148, band toward D11
